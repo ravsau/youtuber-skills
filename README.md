@@ -72,7 +72,7 @@ npx skills add ravsau/youtuber-skills --skill youtube-script
 Guidelines only, as a `CLAUDE.md` (the five principles the skills are built on):
 
 ```bash
-curl -o CLAUDE.md https://raw.githubusercontent.com/ravsau/youtuber-skills/main/CLAUDE.md
+curl -o CLAUDE.md https://raw.githubusercontent.com/ravsau/youtuber-skills/main/AGENTS.md
 ```
 
 Manual, without npx:
