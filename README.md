@@ -1,12 +1,14 @@
 # youtuber-skills
 
-Claude Code skills for YouTube creators. Package before you film, script the hook, gate the upload.
+13 Claude Code skills for YouTube creators: titles, thumbnails, scripts, retention, outliers.
 
 [![skills.sh](https://skills.sh/b/ravsau/youtuber-skills)](https://skills.sh/ravsau/youtuber-skills)
 
 ```bash
-npx skills add ravsau/youtuber-skills --skill youtube-packaging
+npx skills add ravsau/youtuber-skills
 ```
+
+Start with [titles and thumbnails](skills/youtube-packaging/), [scripts](skills/youtube-script/) or [outlier research](skills/youtube-outliers/), or see [all 13 skills](#skills).
 
 ## Same prompt, with and without the skill
 
@@ -43,7 +45,7 @@ The title answers the question with a number and a failure. The thumbnail shows 
 | [youtube-channel-audit](skills/youtube-channel-audit/) | last 10-20 uploads, channel page | top-20% publish bar, outlier variable, page fixes |
 | [youtube-connect](skills/youtube-connect/) | your Google account, once | real views, CTR, retention curves and comments for the skills above |
 
-Every skill is under 90 lines: input, output, steps, template, one example.
+Every `SKILL.md` is under 100 lines.
 
 ## Connect your channel (optional, recommended)
 
@@ -55,13 +57,7 @@ Without a connection, the skills that use numbers (retention, channel audit, des
 
 The agent walks the Google Cloud Console with your browser, you click Allow once, and the access is read-only. The skill ships no code. The agent writes a short script in your folder and shows it before it runs. Details in [youtube-connect](skills/youtube-connect/).
 
-## Install
-
-All skills:
-
-```bash
-npx skills add ravsau/youtuber-skills
-```
+## Other ways to install
 
 One skill:
 
