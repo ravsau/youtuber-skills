@@ -1,6 +1,6 @@
 # youtuber-skills
 
-13 Claude Code skills for YouTube creators: titles, thumbnails, scripts, retention, outliers.
+Agent skills for YouTube creators who want to write scripts, design thumbnails and find outliers.
 
 [![skills.sh](https://skills.sh/b/ravsau/youtuber-skills)](https://skills.sh/ravsau/youtuber-skills)
 
@@ -8,7 +8,11 @@
 npx skills add ravsau/youtuber-skills
 ```
 
-Start with [titles and thumbnails](skills/youtube-packaging/), [scripts](skills/youtube-script/) or [outlier research](skills/youtube-outliers/), or see [all 13 skills](#skills).
+Try the [script skill](skills/youtube-script/) with a title and the points you can show on camera. For example:
+
+> Use youtube-script to outline “How I plan a YouTube video before filming.” Cover picking a title, sketching the thumbnail and writing the opening line.
+
+You’ll get a timed outline with a hook, a payoff for each section and a list of shots. You can also start with [titles and thumbnails](skills/youtube-packaging/) or [outlier research](skills/youtube-outliers/).
 
 ## Same prompt, with and without the skill
 
