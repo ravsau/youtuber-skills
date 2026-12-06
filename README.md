@@ -51,6 +51,8 @@ The title answers the question with a number and a failure. The thumbnail shows 
 
 Every `SKILL.md` is under 100 lines.
 
+Last refreshed 2026-12-06: six sourced updates to five skills. What was kept and what was cut, with sources, is in [RESEARCH.md](RESEARCH.md#2026-12-refresh).
+
 ## Connect your channel (optional, recommended)
 
 Without a connection, the skills that use numbers (retention, channel audit, description, comments, edit list) ask you to paste them from Studio. With `youtube-connect`, they read the real numbers instead: views, impressions, CTR, average view duration, the full retention curve, and comments.

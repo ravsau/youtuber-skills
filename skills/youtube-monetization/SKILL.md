@@ -24,6 +24,7 @@ Output: a control table for current revenue, a ranked stack of 3-5 streams, and 
 - Under 1K subscribers, sell a service or a small product before ad eligibility.
 - Every stream must map to a topic the channel already covers.
 - Give each potential amount as a range and mark it as an estimate.
+- For an ad-revenue line, use a published RPM, not a guess: AIR Media-Tech's 300 channels had a median long-form RPM of $2.30 per 1,000 views after YouTube's share, and Shorts paid 3-14% of that (https://air.io/en/air-data-findings/youtube-monetization-statistics-2026, updated 2026-10-01). Label it directional; it is one agency's channels.
 
 ## Output format
 

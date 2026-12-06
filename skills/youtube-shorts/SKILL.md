@@ -31,9 +31,11 @@ Output: one format call with the reason, the slices to cut, and a one-week calen
 
 - Shorts: new niche, topic test before a long video, best moment of a long video, a tip under 60 seconds.
 - Long-form: needs depth, needs ad revenue, builds authority, needs watch hours.
-- Both is the default when capacity allows. Long-form first, then cut the Shorts from it.
-- A Short opens on the payoff in the first second. No greeting, no context.
+- Both is the default when capacity allows. Long-form first, then cut the Shorts from it. A Short opens on the payoff in the first second. No greeting, no context.
 - Shorts rank on audio, hashtags, and loop rate. Title and description matter less.
+- Add something of your own to every Short. Since 2026-10-01 YouTube reduces reach for re-uploads of other creators' videos; clips cut from your own long-form are not the target (https://socialmediatoday.com/news/youtube-updates-shorts-algorithm-to-put-more-focus-on-original-content/831976).
+- Set a custom Shorts thumbnail, now open to all creators, and keep the key content inside the centre 2:3 of the 9:16 frame (https://socialmediatoday.com/news/youtube-enables-custom-shorts-thumbnails/875687, https://air.io/en/trending/youtube-co-view-counts-studio-insights). A/B tests do not run on Shorts.
+- Do not pick Shorts for ad revenue. In AIR Media-Tech's data (274 channels, May 2025 to May 2026) Shorts paid 3-14% of long-form RPM, and most channels needed 11,000 to 34,000 Shorts views to match 1,000 long-form views (https://air.io/en/air-data-findings/youtube-monetization-statistics-2026).
 - Swipe-away in the first 2 seconds is the filter. Target 90%+ retention; under 70% means the hook, not the topic, failed.
 - Any vertical or square upload of 3 minutes or less is a Short by YouTube's rule. Cut to 2:59 or shoot horizontal if you want long-form treatment.
 
