@@ -12,7 +12,7 @@ Output: an outlier table, the formats behind them, and 3 adaptations ready to pa
 ## Steps
 
 1. List 5-8 channels: direct niche, adjacent niche, one unrelated niche with the same audience age.
-2. For each channel, take the last 20 videos and compute the average views. Flag any video at 3x or more.
+2. For each channel, take the last 20 videos and compute the average views. Flag any video at 3x or more. For a 3x to under 5x video, also check the 5 uploads on each side of it; if they sit above the channel average too, the lift is channel growth, so drop it.
 3. Drop outliers caused by news events or collabs. Keep format-driven ones.
 4. For each kept outlier, strip the topic and write the format as one sentence with blanks.
 5. Write 3 adaptations that fill the blanks with the creator's niche, angle, and budget.
@@ -25,6 +25,9 @@ Output: an outlier table, the formats behind them, and 3 adaptations ready to pa
 - Every adaptation must add something the original cannot: expertise, data, or access.
 - If public view counts are unavailable, say so and ask for the creator's own numbers.
 - Never list an outlier without its multiple.
+- Trust 5x and above first. OverseerOS checked 7,642 videos at 3x or more: 28.7% sat below its channel-trend threshold, 41.1% of the 3x to under 5x band against 17.7% of the 20x+ band (https://www.overseeros.com/blog/youtube-outlier-reliability-study, 2026-11-05).
+- YouTube Studio's Research tab scores a video against the channel's earlier uploads of the same format (5x on long-form means five times their views) with no stated time window (https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/, 2026-11-14). Recompute with your own window before you quote it.
+- Public view counts include estimated TV co-viewers from 2026-11-16, so a video published after that date is not comparable to an older one on public views alone (https://ppc.land/youtube-adds-estimated-tv-co-viewers-to-public-view-counts/). Compare uploads from the same period.
 
 ## Output format
 

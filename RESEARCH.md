@@ -78,3 +78,33 @@ Each skill maps to a topic area from the research:
 | production-ops | MrBeast Handbook, Paddy Galloway |
 | outlier-hunter | MrBeast, Jake Thomas, Paddy Galloway |
 | virality-gate | Composite from all sources |
+
+## 2026-12 refresh
+
+Read 2026-12-06. Kept six updates across five agent skills. Bar: a specific, checkable claim from an official page or a source with a stated sample, not already in the repo, and it changes a step.
+
+| Kept | Skill | Claim | Source |
+|------|-------|-------|--------|
+| 1 | youtube-packaging | A/B test takes up to 3 titles and thumbnails, picks on overall watch time, finishes within two weeks, desktop only, not Shorts, Scheduled Lives or Premieres | https://support.google.com/youtube/answer/16391400 |
+| 2 | youtube-shorts | Shorts recommendations reduce reach of re-uploads from other creators from 2026-10-01; clips from your own long-form are not the target | https://socialmediatoday.com/news/youtube-updates-shorts-algorithm-to-put-more-focus-on-original-content/831976, https://www.tubebuddy.com/blog/youtube-creator-news-october-2026/ |
+| 3 | youtube-shorts | Custom Shorts thumbnails open to all creators; keep key content in the centre 2:3 of the frame | https://socialmediatoday.com/news/youtube-enables-custom-shorts-thumbnails/875687, https://air.io/en/trending/youtube-co-view-counts-studio-insights |
+| 4 | youtube-shorts, youtube-monetization | Shorts paid 3-14% of long-form RPM; 11,000-34,000 Shorts views matched 1,000 long-form views; median long-form RPM $2.30 (274 to 300 channels, May 2025 to May 2026, one agency) | https://air.io/en/air-data-findings/youtube-monetization-statistics-2026 |
+| 5 | youtube-outliers | 28.7% of 7,642 videos at 3x or more sat below a channel-trend threshold (41.1% of 3x to under 5x, 17.7% of 20x+); Studio's outlier score compares with earlier same-format uploads, no stated window | https://www.overseeros.com/blog/youtube-outlier-reliability-study, https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/ |
+| 6 | youtube-outliers, youtube-channel-audit | Public view counts include estimated TV co-viewers from 2026-11-16; Studio gives a co-view rate to get back to baseline views | https://ppc.land/youtube-adds-estimated-tv-co-viewers-to-public-view-counts/, https://www.tubebuddy.com/blog/youtube-creator-news-november-2026 |
+
+Cut, with the reason:
+
+| Item | Source | Reason |
+|------|--------|--------|
+| Video A/B tests with 7 days to pick, intros first | https://blog.youtube/creator-and-artist-stories/creator-insider-paddy-galloway-youtube-ab-testing-ask-studio/ | Not released; no date. Revisit when it ships |
+| "Title does more than thumbnail": 2,000 vs 176,000 views | https://x.com/natecurtiss_yt/status/2129268564284887175 | One agency case, no second source |
+| Rotate the proof type per lesson | https://x.com/FaradayYouTube/status/2128610262945038615 | No result stated |
+| "Title with the question your buyer asks ChatGPT" (cited at under 250 views) | https://x.com/natecurtiss_yt/status/2129017660763488371 | One unverified anecdote |
+| Add b-roll, add an animation every 5 to 10 seconds | https://x.com/natecurtiss_yt/status/2129488618108383238 | No numbers |
+| Shorts consistency bonus pilot | https://www.tubefilter.com/2026/10/23/youtube-shorts-pilot-program-consistency-bonus-test/ | Invite only, no targets or amounts |
+| $20 payout threshold test | https://www.tubefilter.com/2026/10/28/youtube-partner-program-lower-payout-threshold-test/ | Random test group; changes no step |
+| Hook deadlines 0:10 / 0:18 / 0:28, weakest-link hook score, cards at a leak, keyword protection rule | https://github.com/sergebulaev/youtube-skills, https://github.com/Jakeschincariol/youtube-agent-skill, https://github.com/ahmedsakri/youtube-agent-pro, https://github.com/adityaarsharma/youtube-marketing-skills | Other agent-skill repos; none cites data behind the numbers |
+| 13 or 60 second Shorts, 200 Shorts for steady growth | https://vidiq.com/blog/post/youtube-shorts-algorithm/ | No method or study date |
+| Spam lock, hacked-channel pause, Hype expansion, Ask Studio mobile | https://www.tubebuddy.com/blog/youtube-creator-news-november-2026 | Policy or tool news; changes no skill step |
+| Feb 2027 Shorts YPP thresholds | secondary pages disagree (10 vs 20 million) | Official post not read |
+
