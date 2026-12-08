@@ -102,6 +102,7 @@ Each skill maps to a topic area from the research:
 | algorithm-2026 | vidIQ, OutlierKit, YouTube Creator Academy |
 | shorts-strategy | Mediacube, vidIQ, YouTube internal data |
 | youtube-description | Description Audit 2026-09-20 (MrBeast x4, AI teaching lane x8) |
+| youtube-tags | YouTube Help, Creator Insider, 24-video popular sample (2026-12-07), Backlinko, Briggsby |
 | seo-discovery | vidIQ, Think Media |
 | monetization-stack | Colin & Samir, Roberto Blake, Ali Abdaal, Derral Eves |
 | production-ops | MrBeast Handbook, Paddy Galloway |
