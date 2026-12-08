@@ -44,6 +44,7 @@ The title answers the question with a number and a failure. The thumbnail shows 
 | [youtube-outliers](skills/youtube-outliers/) | a niche or channel | 3x outlier videos, their format, 3 adaptations |
 | [youtube-virality-gate](skills/youtube-virality-gate/) | a finished video plan | 8 gates, SHIP / FIX / KILL |
 | [youtube-description](skills/youtube-description/) | title + transcript, optional metrics | search vs browse call, title check, paste-ready description, tags |
+| [youtube-tags](skills/youtube-tags/) | title, names, or existing Studio tags | `leave blank` or paste-ready Studio tags for real misspellings (`/500` chars) |
 | [youtube-shorts](skills/youtube-shorts/) | a topic | Shorts / long-form / both, with a calendar |
 | [youtube-monetization](skills/youtube-monetization/) | niche, subs, revenue | ranked revenue stack, 90-day plan |
 | [youtube-channel-audit](skills/youtube-channel-audit/) | last 10-20 uploads, channel page | top-20% publish bar, outlier variable, page fixes |

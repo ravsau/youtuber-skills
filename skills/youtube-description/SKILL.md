@@ -18,7 +18,7 @@ The [description audit and tag research](../../RESEARCH.md) explain these choice
 4. Write the head: the one offer for this video (sponsor, product or booking), one line, `label → url`. Money above the fold.
 5. Write the objection line: name the top comment before it exists (what was estimated, not measured, or skipped). Mandatory.
 6. Write the body in the surface's shape (template below), then paste the fixed footer. Never edit the footer per video. Search body line 1 is keyword + claim, line 2 is what the viewer gets.
-7. Leave Studio tags blank by default. If viewers commonly misspell a name or term in the video, add the spelling they use.
+7. Leave Studio tags blank by default (see `youtube-tags`). If viewers commonly misspell a name or term in the video, add the spelling they use.
 8. If metrics were given, name the one problem: CTR under 4% is packaging, midpoint retention is editing, no session continuation is the end screen.
 9. Check: one objection line, one comment question, zero subscribe requests, no hand-written CTA inside the body.
 
