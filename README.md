@@ -8,15 +8,9 @@ Agent skills for YouTube creators who want to write scripts, design thumbnails a
 npx skills add ravsau/youtuber-skills
 ```
 
-Try the [script skill](skills/youtube-script/) with a title and the points you can show on camera. For example:
-
-> Use youtube-script to outline “How I plan a YouTube video before filming.” Cover picking a title, sketching the thumbnail and writing the opening line.
-
-You’ll get a timed outline with a hook, a payoff for each section and a list of shots. You can also start with [titles and thumbnails](skills/youtube-packaging/) or [outlier research](skills/youtube-outliers/).
-
 ## Same prompt, with and without the skill
 
-Prompt: `package this: how many coding agents a 128GB Mac can run at once before it breaks`
+Prompt (an invented topic): `package this: how many coding agents a 128GB Mac can run at once before it breaks`
 
 Without:
 
@@ -30,6 +24,14 @@ With `youtube-packaging`:
 > Click 5, Deliver 4. Image prompt ready to paste.
 
 The title answers the question with a number and a failure. The thumbnail shows the break instead of repeating "128GB". More pairs in [EXAMPLES.md](EXAMPLES.md).
+
+## Try one
+
+Give the [script skill](skills/youtube-script/) a title and the points you can show on camera:
+
+> Use youtube-script to outline “How I plan a YouTube video before filming.” Cover picking a title, sketching the thumbnail and writing the opening line.
+
+You’ll get a timed outline with a hook, a payoff for each section and a list of shots. You can also start with [titles and thumbnails](skills/youtube-packaging/) or [outlier research](skills/youtube-outliers/).
 
 ## Skills
 
