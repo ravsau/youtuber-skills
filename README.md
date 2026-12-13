@@ -25,14 +25,6 @@ With `youtube-packaging`:
 
 The title answers the question with a number and a failure. The thumbnail shows the break instead of repeating "128GB". More pairs in [EXAMPLES.md](EXAMPLES.md).
 
-## Try one
-
-Give the [script skill](skills/youtube-script/) a title and the points you can show on camera:
-
-> Use youtube-script to outline “How I plan a YouTube video before filming.” Cover picking a title, sketching the thumbnail and writing the opening line.
-
-You’ll get a timed outline with a hook, a payoff for each section and a list of shots. You can also start with [titles and thumbnails](skills/youtube-packaging/) or [outlier research](skills/youtube-outliers/).
-
 ## Skills
 
 | Skill | Give it | Get back |
@@ -53,6 +45,14 @@ You’ll get a timed outline with a hook, a payoff for each section and a list o
 | [youtube-connect](skills/youtube-connect/) | your Google account, once | real views, CTR, retention curves and comments for the skills above |
 
 Every `SKILL.md` is under 100 lines.
+
+## Try one
+
+Give the [script skill](skills/youtube-script/) a title and the points you can show on camera:
+
+> Use youtube-script to outline “How I plan a YouTube video before filming.” Cover picking a title, sketching the thumbnail and writing the opening line.
+
+You’ll get a timed outline with a hook, a payoff for each section and a list of shots.
 
 ## Connect your channel (optional, recommended)
 
