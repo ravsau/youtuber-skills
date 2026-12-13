@@ -46,6 +46,8 @@ The title answers the question with a number and a failure. The thumbnail shows 
 
 Every `SKILL.md` is under 100 lines.
 
+Last refreshed 2026-12-06: six sourced updates to five skills. What was kept and what was cut, with sources, is in [RESEARCH.md](RESEARCH.md#2026-12-refresh).
+
 ## Try one
 
 Give the [script skill](skills/youtube-script/) a title and the points you can show on camera:

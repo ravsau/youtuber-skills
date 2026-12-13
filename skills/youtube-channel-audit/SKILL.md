@@ -22,6 +22,7 @@ Output: the publish bar, the outlier variable to test next, one fix per channel 
 ## Rules
 
 - Median beats mean. One viral video hides nine misses in a mean.
+- From 2026-11-16 Studio and public views include estimated TV co-viewers. For uploads on both sides of that date, divide views by the Studio co-view rate (the "baseline views without co-viewers" figure) before you compute the median or views per subscriber; engaged views exclude co-views (https://ppc.land/youtube-adds-estimated-tv-co-viewers-to-public-view-counts/).
 - One variable per test. A new topic with a new thumbnail style proves nothing.
 - The trailer is the best proof the channel has, not the latest video.
 - A miss is only worth unlisting if it is under 0.3x median and older than 90 days. Do not delete; unlist.
