@@ -8,6 +8,8 @@ Agent skills for YouTube creators who want to write scripts, design thumbnails a
 npx skills add ravsau/youtuber-skills
 ```
 
+If you use Claude Code or Codex, [sign up on Maven with your email](https://maven.com/cloudyeti/o/38f52c?utm_source=github&utm_content=youtuber-skills) to get a free prompt that scores your repo's setup out of 100 in about 5 minutes, plus a 5-page PDF kit for fixing the weak spots.
+
 ## Same prompt, with and without the skill
 
 Prompt (an invented topic): `package this: how many coding agents a 128GB Mac can run at once before it breaks`
